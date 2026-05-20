@@ -1,0 +1,1 @@
+console.log("Swadesh Software website loaded successfully");
